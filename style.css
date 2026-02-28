@@ -1,0 +1,277 @@
+*{
+    margin: 0;
+    padding: 0;
+
+}
+.header{
+    min-height: 100vh;
+    background-image: linear-gradient(rgba(4,9,30,0.7), rgba(4,9,30,0.7)), url(harvey\ restarunt.jpg);
+    background-position: center;
+    background-size: cover;
+    position: relative;
+    width: 100%;
+}
+nav{
+    display: flex;
+    padding: 2% 6%;
+    justify-content: space-between;
+    align-items: center;
+
+}
+nav h2{
+    width: 300px;
+    color: white;
+}
+.nav-links{
+    flex: 1;
+    text-align: right;
+
+} 
+.nav-links ul li{
+    list-style: none;
+    display: inline-block;
+    padding: 8px 12px;
+    position: relative;
+}
+.nav-links ul li a{
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+}
+.nav-links ul li::after{
+    content: '';
+    height: 0%;
+    height: 2px;
+    display: block;
+    
+    margin: auto;
+    transition: 0.3s;
+}
+.nav-links ul li:hover::after{
+    background: gold;
+    width: 100%;
+}
+.text-box{
+    width: 90%;
+    color: gold;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+}
+.text-box h1{
+    font-size: 60px;
+}
+.text-box p{
+    margin: 10px 0 40px;
+    font-size: 14px;
+    color: white; 
+}
+.btn{
+    display: inline-block;
+    text-decoration: none;
+    color: white;
+    border: 1px solid brown;
+    padding: 12px 30px;
+    font-size: 20px;
+    background: transparent;
+    position: relative;
+    cursor: pointer;
+}
+.btn:hover{
+    background: brown;
+    transition: 1s;
+    
+}
+.menu{
+    text-align: center;
+    width: 80%;
+    margin: auto;
+    padding-top: 100px;
+}
+h1{
+    font-size: 40px;
+    font-weight: 600;
+}
+p{
+    color: black;
+    font-size: 14px;
+    font-weight: 300;
+    padding: 10px;
+    line-height: 22px;
+}
+.row{
+    margin-top: 5%;
+    display: flex;
+    justify-content: space-between;
+    
+}
+.menu-col{
+    flex-basis: 31%;
+    background: gold;
+    border-radius: 10px;
+    margin-bottom: 5%;
+    padding: 20px 12px;
+    box-sizing: border-box;
+}
+h2{
+    text-align: center;
+    font-weight: 600;
+    margin: 10px 0;
+}
+@media(max-width: 700px){
+    .row{
+        flex-direction: column;
+    }
+
+}
+.services{
+    width: 80%;
+    margin: auto;
+    text-align: center;
+    padding-top: 50px;
+}
+img{
+    width: 300px;
+    height: 400px;
+    display: block;
+}
+.service-col{
+    flex-basis: 32%;
+    border-radius: 10px;
+    margin-bottom: 30px;
+    position: relative;
+}
+.layer{
+    background: transparent;
+    height: 100%;
+    width: 100%; 
+    position: absolute;
+    top: 0;
+    left: 0;
+    transform: 0.5s;
+
+}
+.layer:hover{
+    background: rgba(226,0,0,0.7);
+
+}
+.layer h3{
+    width: 100%;
+    font-weight: 500;
+    color: white;
+    font-size: 26px;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    position: absolute;
+    opacity: 0;
+    transition: 0.5s;
+}
+.layer:hover h3{
+    bottom: 49%;
+    opacity: 1;
+}
+.facilities{
+    width: 80%;
+    margin: auto;
+    text-align: center;
+    padding-top: 100px;
+
+}
+.facilities{
+    flex: 31%;
+    border-radius: 10px;
+    margin-bottom: 5%;
+    text-align: left;
+}
+.testimonials{
+    text-align: center;
+    width: 80%;
+    padding: 100px;
+    
+}
+.ctn-col{
+    flex-basis: 29%;
+    padding: 20px 12px;
+    background: brown;
+    position: relative;
+    
+
+}
+.testimonials img{
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+    left: 50%;
+    transform: translateX(-50%);
+    padding: 10px;
+    
+}
+.testimonials p{
+    font-weight: 100;
+    color: black;
+    font-size: 14px;
+    padding: 10px;
+    text-align: left;
+    border-bottom: 40%;
+}
+
+.contact-us{
+    width: 80%;
+    margin: 100px auto;
+    background-image: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url(stock-photo-engineers-are-helping-to-design-work-on-blueprints-and-collaborate-on-structural-analyzing-of-1724713963.jpg);
+    background-size: cover;
+    background-position: center;
+    padding: 100px 0;
+    text-align: center;
+
+}
+.contact-us h1{
+    color: white;
+}
+.contact-us input{
+    width: 400px;
+    height: 30px;
+    flex: 1;
+    padding: 10px;
+    border-radius: 10px;
+}
+.contact-us textarea{
+    width: 410px;
+    height: 50px;
+    padding: 10px;
+    border-radius: 10px;
+}
+::placeholder{
+    background: transparent;
+    color: black;
+    font-size: 15px;
+}
+#btnn{
+    background: blue;
+    padding: 10px;
+    width: 150px;
+    height: 40px;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+#btnn:hover{
+    background: gold;
+}
+#text{
+    color: white;
+    font-size: 20px;
+
+}
+
+
+
+
+
+
+
+
